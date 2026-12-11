@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="PostPilot icon concept: P with paper plane">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151A33"/>
+      <stop offset="1" stop-color="#080A10"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.22" cy="0.12" r="0.85">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mark1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C7D2FE"/>
+      <stop offset="0.42" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="118" fill="url(#bg1)"/>
+  <rect width="512" height="512" rx="118" fill="url(#glow1)"/>
+  <rect x="16" y="16" width="480" height="480" rx="104" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="2"/>
+  <rect x="146" y="116" width="54" height="280" rx="27" fill="url(#mark1)"/>
+  <path d="M200 116 L 404 194 L 200 272 L 262 194 Z" fill="url(#mark1)"/>
+  <path d="M200 194 L 306 194 L 200 272 Z" fill="#EEF2FF" opacity="0.22"/>
+</svg>
