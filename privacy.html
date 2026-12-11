@@ -29,8 +29,8 @@
         <p class="eyebrow">Legal</p>
         <h1>Privacy Policy</h1>
         <p class="lede">
-          PostPilot is a personal, self-hosted scheduling tool. This policy explains what information
-          the app accesses when the owner connects an account, how that information is used, and how
+          PostPilot is a self-hosted scheduling tool for creators and social media teams. This policy explains what information
+          the app accesses when the user connects an account, how that information is used, and how
           it can be deleted.
         </p>
         <p class="meta">Effective December 10, 2026 · Last updated December 10, 2026</p>
@@ -41,7 +41,7 @@
             <p>
               PostPilot ("the app") is operated by <strong>Valentino Rusli</strong> ("the developer").
               The app is not a public social network or a multi-tenant service. It has no public
-              sign-up and is used only by the account owner and trusted people who have the local
+              sign-up and is used only by the team that deploys it and trusted people who have the
               dashboard password.
             </p>
           </section>
@@ -50,27 +50,27 @@
             <h2>2. Information the app accesses</h2>
             <ul>
               <li>
-                <strong>Google / YouTube account data.</strong> With the owner's permission, the app
-                requests permission to upload videos to the owner's YouTube channel and read-only
+                <strong>Google / YouTube account data.</strong> With the user's permission, the app
+                requests permission to upload videos to the user's YouTube channel and read-only
                 access to the channel's name and ID, which is used to show the connected account
                 inside the app.
               </li>
               <li>
-                <strong>TikTok account data.</strong> With the owner's permission, the app requests
+                <strong>TikTok account data.</strong> With the user's permission, the app requests
                 basic profile information (display name, username, avatar; scope
-                <code>user.info.basic</code>), permission to upload the owner's chosen videos (scope
-                <code>video.upload</code>), and permission to create a Direct Post after the owner
+                <code>user.info.basic</code>), permission to upload the user's chosen videos (scope
+                <code>video.upload</code>), and permission to create a Direct Post after the user
                 explicitly chooses privacy and posting options (scope <code>video.publish</code>).
                 The app also reads TikTok's creator information response (allowed privacy levels,
                 interaction availability, and maximum video duration) to render the posting options.
               </li>
               <li>
-                <strong>Facebook and Instagram account data.</strong> With the owner's permission, the
+                <strong>Facebook and Instagram account data.</strong> With the user's permission, the
                 app receives access tokens and the names of the Pages or professional accounts the
-                owner manages, and uses them to publish the videos and photos the owner chooses.
+                user manages, and uses them to publish the videos and photos the user chooses.
               </li>
               <li>
-                <strong>Content the owner chooses.</strong> Video and photo files, titles,
+                <strong>Content the user chooses.</strong> Video and photo files, titles,
                 descriptions, hashtags, captions, schedules, and target accounts entered in the app.
               </li>
               <li>
@@ -87,10 +87,10 @@
 
           <section>
             <h2>3. How the information is used</h2>
-            <p>The information is used only to perform the actions the owner requests:</p>
+            <p>The information is used only to perform the actions the user requests:</p>
             <ul>
-              <li>connecting and verifying the social accounts the owner authorizes;</li>
-              <li>uploading and scheduling the owner's own content at the chosen times;</li>
+              <li>connecting and verifying the social accounts the user authorizes;</li>
+              <li>uploading and scheduling the user's own content at the chosen times;</li>
               <li>refreshing tokens, checking connection health, and retrying failed uploads;</li>
               <li>showing upload progress, history, logs, and reminders in the dashboard;</li>
               <li>protecting the dashboard with a password and a signed session cookie.</li>
@@ -104,16 +104,16 @@
           <section>
             <h2>4. TikTok and Direct Post</h2>
             <p>
-              When the owner prepares a TikTok post, the app calls TikTok's Query Creator Info
+              When the user prepares a TikTok post, the app calls TikTok's Query Creator Info
               endpoint and shows the creator's nickname, username, avatar, allowed privacy levels,
-              interaction settings, and maximum video duration. The owner must explicitly choose a
+              interaction settings, and maximum video duration. The user must explicitly choose a
               privacy level, decide whether comments, Duet, and Stitch are allowed, declare
               commercial content when relevant, and confirm TikTok's Music Usage Confirmation.
             </p>
             <p>
               If the app is not yet approved for Direct Post, TikTok rejects the request and the app
               uses TikTok's official inbox upload endpoint. The video appears as a draft in the
-              owner's TikTok inbox, and the owner finishes and publishes it inside the TikTok app.
+              user's TikTok inbox, and the user finishes and publishes it inside the TikTok app.
               The app does not request TikTok passwords, direct messages, follower lists, analytics,
               or advertising data.
             </p>
@@ -122,7 +122,7 @@
           <section>
             <h2>5. Where the information is stored</h2>
             <p>
-              The app runs on the owner's own computer. The local database, media files, logs, and
+              The app runs on the user's own computer. The local database, media files, logs, and
               backups are stored on that computer. The developer does not operate a server that
               receives, stores, or processes this information, and the developer does not have access
               to it.
@@ -130,10 +130,10 @@
             <p>
               OAuth access and refresh tokens are encrypted with AES-256-GCM before they are stored.
               The dashboard is protected by a password, and internal API routes require a signed
-              session cookie. When the owner enables the optional public tunnel, platform servers
+              session cookie. When the user enables the optional public tunnel, platform servers
               (for example Instagram or TikTok) may fetch media through a randomly named public URL,
               and that traffic passes through the tunnel provider (Cloudflare). The tunnel can be
-              turned off by the owner at any time.
+              turned off by the user at any time.
             </p>
           </section>
 
@@ -142,32 +142,32 @@
             <p>The app does not sell, rent, or trade personal data. Data is shared only as needed with:</p>
             <ul>
               <li>
-                the services the owner connects (Google/YouTube, TikTok, Facebook/Instagram) to carry
+                the services the user connects (Google/YouTube, TikTok, Facebook/Instagram) to carry
                 out authentication and publishing;
               </li>
               <li>
-                a public tunnel or hosting provider, only if the owner chooses to enable one, to
-                forward HTTPS requests to the owner's computer;
+                a public tunnel or hosting provider, only if the user chooses to enable one, to
+                forward HTTPS requests to the user's computer;
               </li>
-              <li>the network or hosting provider the owner chooses to run the app.</li>
+              <li>the network or hosting provider the user chooses to run the app.</li>
             </ul>
           </section>
 
           <section>
             <h2>7. Retention</h2>
             <ul>
-              <li>Posts, targets, and media are kept until the owner deletes them.</li>
+              <li>Posts, targets, and media are kept until the user deletes them.</li>
               <li>Orphaned media can be cleaned up automatically after 14 days.</li>
               <li>Job logs are capped at about the 5,000 most recent entries.</li>
               <li>The local backup folder keeps the 7 most recent database snapshots and a media mirror.</li>
-              <li>Account tokens are kept until the owner disconnects or deletes the account in the app.</li>
+              <li>Account tokens are kept until the user disconnects or deletes the account in the app.</li>
             </ul>
           </section>
 
           <section>
-            <h2>8. Deletion and owner controls</h2>
+            <h2>8. Deletion and user controls</h2>
             <p>
-              The owner can disconnect any account from the app's <strong>Accounts</strong> page.
+              The user can disconnect any account from the app's <strong>Accounts</strong> page.
               Disconnecting removes the stored tokens and related target records from the local
               database. Unpublished posts can be deleted from the dashboard. Content that is already
               published must be deleted on the platform itself.
@@ -180,7 +180,7 @@
             </ul>
             <p>
               For access, correction, export, or deletion requests, contact
-              <a href="mailto:ekorusli27@gmail.com">ekorusli27@gmail.com</a>. The owner can also delete
+              <a href="mailto:ekorusli27@gmail.com">ekorusli27@gmail.com</a>. The user can also delete
               the app's local <code>data</code> folder to remove all local records.
             </p>
           </section>
@@ -198,8 +198,8 @@
           <section>
             <h2>10. Security</h2>
             <p>
-              Because data is stored only on the owner's computer, its protection depends on the
-              owner's device security. The owner should keep the operating system updated, protect the
+              Because data is stored only on the user's computer, its protection depends on the
+              user's device security. The user should keep the operating system updated, protect the
               dashboard password, and not share the app's <code>.env</code> file or <code>data</code>
               folder. No system is completely risk-free.
             </p>
@@ -209,7 +209,7 @@
             <h2>11. Children</h2>
             <p>
               The app is not directed to children under 13 (or the minimum age required in the
-              owner's jurisdiction) and does not knowingly collect information from them.
+              user's jurisdiction) and does not knowingly collect information from them.
             </p>
           </section>
 
@@ -240,7 +240,7 @@
       </main>
 
       <footer class="site-footer">
-        <span>PostPilot — personal scheduling tool that runs on the owner's computer.</span>
+        <span>PostPilot — scheduling tool for creators and social media teams.</span>
         <span><a href="/">Home</a> · <a href="/terms.html">Terms</a></span>
       </footer>
     </div>

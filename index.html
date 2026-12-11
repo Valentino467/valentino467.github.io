@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>PostPilot — personal scheduling tool</title>
+    <title>PostPilot — scheduling dashboard for creators</title>
     <meta
       name="description"
-      content="PostPilot is a personal, self-hosted tool for scheduling the owner's own videos and photos to YouTube, Facebook Pages, Instagram, and TikTok."
+      content="PostPilot is a scheduling dashboard for creators and social media teams publishing original videos and photos to YouTube, Facebook Pages, Instagram, and TikTok."
     />
     <link rel="stylesheet" href="/assets/legal.css" />
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
@@ -26,12 +26,13 @@
       </header>
 
       <main class="card">
-        <p class="eyebrow">Personal scheduling tool</p>
+        <p class="eyebrow">Scheduling dashboard</p>
         <h1>PostPilot</h1>
         <p class="lede">
-          PostPilot is a personal desktop tool that helps a content creator schedule and upload their
-          own short videos and photos to their own social media accounts (YouTube, Facebook Pages,
-          Instagram, and TikTok). It runs on the creator's own computer and is not a hosted service.
+          PostPilot is a self-hosted scheduling dashboard for creators and social media teams. It
+          helps a user prepare original videos and photos and publish them to channels they own or
+          are authorized to manage on YouTube, Facebook Pages, Instagram, and TikTok. Each team runs
+          its own instance; it is not a hosted social network.
         </p>
         <p class="meta">Effective December 10, 2026 · Last updated December 10, 2026</p>
 
@@ -39,9 +40,9 @@
           <section>
             <h2>What it does</h2>
             <ul>
-              <li>Lets the account owner choose a video or photo file, write a title, description, and tags, and pick a publishing time.</li>
-              <li>Sends the content to the owner's connected accounts at the scheduled time.</li>
-              <li>Shows the status of each upload and reminds the owner when a connection needs to be renewed.</li>
+              <li>Lets the user choose a video or photo file, write a title, description, and tags, and pick a publishing time.</li>
+              <li>Sends the content to the user's connected accounts at the scheduled time.</li>
+              <li>Shows the status of each upload and reminds the user when a connection needs to be renewed.</li>
             </ul>
           </section>
 
@@ -49,26 +50,26 @@
             <h2>How it uses account data</h2>
             <ul>
               <li>
-                <strong>Google / YouTube:</strong> permission to upload videos to the owner's channel
+                <strong>Google / YouTube:</strong> permission to upload videos to the user's channel
                 and to read the channel's name and ID, so the connected account can be shown in the
                 app.
               </li>
               <li>
                 <strong>TikTok:</strong> permission to read basic profile information
-                (<code>user.info.basic</code>), upload the owner's chosen videos
-                (<code>video.upload</code>), and create a Direct Post after the owner explicitly
+                (<code>user.info.basic</code>), upload the user's chosen videos
+                (<code>video.upload</code>), and create a Direct Post after the user explicitly
                 chooses the privacy level and posting options (<code>video.publish</code>). While the
                 app is unaudited, TikTok requires the official inbox flow instead: the video is sent
-                to the owner's TikTok inbox as a draft, and the owner finishes and publishes the post
+                to the user's TikTok inbox as a draft, and the user finishes and publishes the post
                 inside the TikTok app.
               </li>
               <li>
-                <strong>Facebook and Instagram:</strong> permission to publish the owner's chosen
-                videos and photos to Pages and professional accounts the owner manages.
+                <strong>Facebook and Instagram:</strong> permission to publish the user's chosen
+                videos and photos to Pages and professional accounts the user manages.
               </li>
             </ul>
             <p>
-              All data stays on the owner's own computer. See the
+              All data stays on the user's own computer. See the
               <a href="/privacy.html">Privacy Policy</a> for details.
             </p>
           </section>
@@ -78,11 +79,11 @@
             <p>
               Before showing the TikTok posting options, PostPilot calls TikTok's Query Creator Info
               endpoint to display the connected creator's nickname, username, and avatar, and to read
-              the privacy levels and interaction settings TikTok allows for that account. The owner
+              the privacy levels and interaction settings TikTok allows for that account. The user
               must choose a privacy level (the app does not pre-select one), decide whether comments,
               Duet, and Stitch are allowed, declare commercial content when relevant, and confirm
               TikTok's Music Usage Confirmation. PostPilot never posts automatically without an
-              owner-created post and these explicit choices.
+              user-created post and these explicit choices.
             </p>
           </section>
 
@@ -115,7 +116,7 @@
       </main>
 
       <footer class="site-footer">
-        <span>PostPilot — personal scheduling tool that runs on the owner's computer.</span>
+        <span>PostPilot — scheduling dashboard for creators and social media teams.</span>
         <span><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></span>
       </footer>
     </div>
